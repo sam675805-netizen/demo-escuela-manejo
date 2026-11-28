@@ -1,0 +1,15 @@
+DEMO Escuela de manejo,Privado / ficticio
+Alcance,"Agenda administrativa para adultos ficticios; referencia local CDMX explícita. Sin licencia, constancia oficial, matrícula real, clase, ruta o trámite."
+Corte demo,2026-10-04
+Efectos,"Sin cobros, mensajes, trámites ni compras."
+Fórmulas,Hasta fila 1000; filas vacías no alertan.
+Validación,Dropdown estricto; rechazo UI manual no probado.
+REQ local / CDMX,SEMOVI publica escuelas registradas y su plataforma advierte que solo escuelas autorizadas pueden ingresar información. Demo no registrada ni autorizada. No generalizar requisitos CDMX al país; expediente exacto de registro pendiente de consulta documental local.
+REQ / consumidor,"LFPC arts. 7, 7 Bis y 12: condiciones y precio total con cargos visibles, comprobante. No prometer licencia/constancia automática."
+REQ / datos,"LFPDPPP: limitar finalidades/accesos y aviso aplicable. Demo solo ID alumno, sin CURP, licencia ni documentos. Menores fuera de alcance."
+POR VERIFICAR / circulación,"Licencias/permisos de instructor/alumno, seguro que cubra enseñanza, condiciones vehiculares, autorización y reglas de circulación requieren revisión local y documental. Hoja no habilita conducir."
+BP / agenda y seguridad,Detectar traslape de mismo vehículo o instructor; canceladas no ocupan. Estado Fuera de uso alerta NO USAR. La hoja no inmoviliza vehículo ni evalúa aptitud.
+Fuente oficial,https://www.semovi.cdmx.gob.mx/tramites-y-servicios/vehiculos-particulares/escuelas-de-conduccion-registradas
+Fuente oficial,https://escuelasdeconduccion.cdmx.gob.mx/
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Federal_de_Proteccion_al_Consumidor.pdf
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
